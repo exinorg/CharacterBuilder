@@ -2,7 +2,8 @@
 
 ![Overview of all 15 frames](overview.jpg)
 
-**Original author:** STORYBOARD — [@storyboard.co.th](https://www.tiktok.com/@storyboard.co.th) on TikTok
+**Original author:** STORYBOARD (@storyboard.co.th)  
+**TikTok:** https://www.tiktok.com/@storyboard.co.th
 
 A small collection of structured **text-to-video / image-to-video prompts** for a stylized 3D character: a young Thai woman with designer-toy proportions (porcelain skin, glossy black hair in a low ponytail, white T-shirt, crimson chong kraben).
 
