@@ -1,5 +1,7 @@
 # Character Builder — Video Generation Prompts
 
+![Overview of all 15 frames](overview.jpg)
+
 A small collection of structured **text-to-video / image-to-video prompts** for a stylized 3D character: a young Thai woman with designer-toy proportions (porcelain skin, glossy black hair in a low ponytail, white T-shirt, crimson chong kraben).
 
 The prompts are written as a director's shot sheet, so a video model can follow timing, camera and performance precisely. The workflow shown in the screenshots chains three tools: an LLM writes the prompt, an image tool prepares the reference frames, and a video model animates them.
