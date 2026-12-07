@@ -2,6 +2,8 @@
 
 ![Overview of all 15 frames](overview.jpg)
 
+**Original author:** STORYBOARD — [@storyboard.co.th](https://www.tiktok.com/@storyboard.co.th) on TikTok
+
 A small collection of structured **text-to-video / image-to-video prompts** for a stylized 3D character: a young Thai woman with designer-toy proportions (porcelain skin, glossy black hair in a low ponytail, white T-shirt, crimson chong kraben).
 
 The prompts are written as a director's shot sheet, so a video model can follow timing, camera and performance precisely. The workflow shown in the screenshots chains three tools: an LLM writes the prompt, an image tool prepares the reference frames, and a video model animates them.
@@ -47,4 +49,4 @@ Every prompt uses the same sections, which makes them easy to adapt to a new cha
 
 ## Credits
 
-The screenshots are frames of a TikTok video by the creator **STORYBOARD** (“Character Builder”, marked as AI-generated content). They are included here only as a visual reference for the prompts; all rights to the original video belong to its creator.
+The screenshots are frames of a TikTok video by **STORYBOARD** ([@storyboard.co.th](https://www.tiktok.com/@storyboard.co.th), verified business account) (“Character Builder”, marked as AI-generated content). They are included here only as a visual reference for the prompts; all rights to the original video belong to its creator.
