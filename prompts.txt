@@ -1,0 +1,215 @@
+
+---
+
+## Prompt 1: Character Builder — Head Swell (Gonfiamento Testa)
+**Formato:** Video 10.0s, 16:9, 24 fps, real-time
+
+### SCENE CONTEXT
+A seamless warm-grey studio, soft even daylight, one young woman alone. One 10.0s continuous shot in stylized 3D animated-film style: a full-body idle where she glances left, right, then throws a sassy look at the lens; the camera pushes in to a medium close-up; her head suddenly swells to a much bigger size and she grabs her face in shock, her whole enlarged head staying inside the frame.
+
+### ACTIVE REFERENCES
+- **@Image 1:** young Thai woman, stylized 3D designer-toy proportions, porcelain-pale skin, long slender neck, glossy jet-black hair with a center part tied in a low ponytail, loose white crew-neck T-shirt, deep crimson-red chong kraben, barefoot, full body standing on a warm-grey seamless studio floor, 100% matches the reference.
+- **@Image 2:** the same woman in a medium close-up, head at normal size, eyes on the lens, same warm-grey background, 100% matches the reference.
+- **@Image 3:** the same woman in the same medium close-up framing with her head enlarged to about 1.3x, body, neck and T-shirt unchanged, the whole head inside the frame with headroom above the hair, 100% matches the reference.
+- **@Image 4:** clean character reference for face, skin, hair and fabric detail: the same woman's face shape, eyes, brows, nose, red lips, rosy cheeks, ears, sleek center-parted hair and white T-shirt texture, rendered naturally against the grey background with soft clean edges, 100% matches the reference. Her gaze follows the action, not this reference.
+
+### LOCATION MAP
+- **Foreground:** empty warm-grey floor with a soft contact shadow under her bare feet.
+- **Midground:** the woman standing at frame center, slightly left of the light.
+- **Background:** a seamless warm-grey cyclorama with no horizon line. The operator works low and centered, slightly on the shadow side to her right.
+
+### FIRST FRAME / BLOCKING
+Exactly @Image 1: full body, centered, heels together, arms hanging relaxed at her sides, chin level, eyes already drifting toward camera-left, camera at chest height about 3.5 m away.
+
+### FORMAT MODE
+One continuous shot. The camera does not cut on its own.
+- **0.0s to 4.0s:** full body, 47°, locked-off with a 0.5 cm breathing float. She shifts her weight onto her left hip, turns her head to look camera-left, then sweeps her gaze across to camera-right, then snaps her eyes to the lens with a quick sassy chin flick and a half-lidded stare; her ponytail swings a beat behind the head turn.
+- **4.0s to 6.0s:** smooth push-in at 1.5 km/h, ending on 29° medium close-up that matches @Image 2 exactly, with the face detail of @Image 4. She settles, shoulders still, eyes locked on the lens, a slow blink.
+- **6.0s to 7.5s (SIGNATURE SHOT):** Her head inflates smoothly from @Image 2 size to @Image 3 size in about 1.0s, like a soft rubber balloon, with one small elastic overshoot and settle; her neck, shoulders and T-shirt stay the same size; hair stays sleek and center-parted. As the head grows, the camera eases back about 40 cm and tilts up slightly so the whole enlarged head, both ears and the top of the hair stay fully inside the frame with clear headroom, ending on the framing of @Image 3.
+- **7.5s to 10.0s:** framing of @Image 3, camera holds with a 1 cm startled shake on her reaction. Her eyes go wide, both hands rise into frame and press flat against her cheeks, fingers spread, mouth opening into a small round "O"; she stays upright on her mark and holds the shocked pose to the end, her whole face, both hands and the top of her head fully visible inside the frame.
+
+### OPTICS
+47° full body for the idle, 29° medium close-up after the push-in, easing slightly wider during the head growth to keep the enlarged head fully in frame. No drift mid-segment except the push-in from 4.0s to 6.0s and the small ease-back from 6.0s to 7.5s.
+
+### CAMERA
+Chest-height studio camera, one smooth forward dolly from full body to medium close-up, a small 40 cm ease-back with a slight tilt up while the head grows, then a still hold. A tiny 1 cm shake only on the shock beat. Clean, soft, even tonal look with gentle falloff on the background.
+
+### ACTION
+She never leaves her mark. Head turns are quick and natural, about 0.6s each, with the eyes leading the head. The sassy glance lands exactly on the lens. The head growth is one smooth, continuous swell with a single soft bounce, centered in the frame. Her hands come up from below frame on the shock beat and both palms land on her cheeks at the same moment; she stays upright with her face toward the lens.
+
+### PERFORMANCE
+Calm, slightly bored doll-like face at the start; a cheeky half-lidded stare with a tiny raised brow on the sassy glance; neutral stare into the lens before the growth; on the growth her eyebrows climb, eyes widen, lips part into a small round shape; on the shock beat her cheeks squash softly under her palms.
+
+### PHYSICS
+Ponytail swings and settles a half-beat behind each head turn. T-shirt sleeves ripple slightly on the weight shift. Chong kraben folds sway once with the hip. Soft contact shadow stays under her feet. Her cheeks give gently under her fingers; the enlarged head has believable weight with a small wobble on the overshoot.
+
+### LIGHTING
+Large soft key from camera-left at 5200K, soft fill from camera-right at about 1:2, gentle rim on hair and shoulders matching the warm-grey background tone, one soft catch-light in each eye. No haze. Her silhouette is lit as part of the room, so hair, ears, neck and shoulders blend into the background with natural soft edges.
+
+### COLOR GRADE
+Warm-grey studio with soft neutral highlights; pale porcelain skin with rosy cheeks; clean white T-shirt; deep crimson chong kraben as the strongest colour; glossy black hair whose outer strands fade naturally into the grey background.
+
+### WARDROBE
+Loose white crew-neck T-shirt with sleeves to the elbows, deep crimson-red chong kraben ending below the knees, barefoot, hair in a sleek low ponytail, exactly as @Image 1.
+
+### AUDIO
+SFX only: soft cotton rustle on the weight shift, a light swish of the ponytail, a small rubbery stretch-and-creak as the head swells with a soft pop on the settle, a quick surprised gasp, a light skin pat as her hands hit her cheeks, quiet studio room tone.
+
+### STYLE
+Stylized 3D animated-film render, smooth matte clay-like skin with soft subsurface scattering, the character fully rendered inside the scene with clean natural edges, playful cartoon timing, real-time.
+
+### OUTPUT SETTINGS
+16:9, 24 fps, real-time, 10.0s.
+
+### POSITIVE LOCKS
+Same woman, same face as @Image 4, same white T-shirt and crimson chong kraben in every frame. Warm-grey seamless studio throughout. Clean natural edges around her hair, ears, neck and shoulders, blending smoothly into the background in every frame. One continuous shot with a single push-in from 4.0s to 6.0s and a small ease-back while the head grows. The head grows to @Image 3 size while the body, neck and T-shirt keep their original size. Her whole face, the top of her hair and both hands stay fully inside the frame until the last frame. Both hands touch her cheeks on the shock beat. Total runtime 10.0s. SFX only.
+
+---
+
+## Prompt 2: Character Builder — Long Legs & Round Torso (Gambe Lunghe e Busto Gonfio)
+**Formato:** Video 10.0s, 16:9, 24 fps, real-time
+
+### SCENE CONTEXT
+A seamless warm-grey studio, soft even daylight, one young woman alone. One 10.0s continuous locked-off wide shot in stylized 3D animated-film style that opens and closes on the exact wide framing of @Image 1: she strikes a haughty, chin-up pose, her legs suddenly stretch to exactly the length shown in @Image 2, she wobbles and fights to stand still on her new stilt-like legs, her torso puffs out round to the size shown in @Image 3 while her arms stay thin and slender, then her whole body shrinks back down to exactly her original @Image 1 size and she ends standing straight, exactly as in @Image 1. The whole clip stays on this same wide framing.
+
+### ACTIVE REFERENCES
+- **@Image 1:** start frame, end frame and framing lock: young Thai woman, stylized 3D designer-toy proportions, porcelain-pale skin, long slender neck, thin slender arms, glossy jet-black hair with a center part tied in a low ponytail, loose white crew-neck T-shirt, deep crimson-red chong kraben, barefoot, full body standing small at the center of a wide warm-grey seamless studio frame with large empty space around her, normal leg length, 100% matches the reference.
+- **@Image 2:** size target for the legs in the same wide frame: the same woman with longer legs, longer shins below the chong kraben, the top of her head at the exact height shown, her feet on the same spot, body width and thin arms unchanged, 100% matches the reference.
+- **@Image 3:** size target for the torso in the same wide frame: the same woman with the same long legs as @Image 2 and the wider, rounder torso shown here: the exact width of the T-shirt, the exact roundness of the chong kraben, head and face the same size, feet on the same spot, 100% matches the reference for torso, clothing and legs. Her arms stay as thin and slender as in @Image 1.
+- **@Image 4:** face-detail reference only: the same woman's face shape, eyes, brows, nose, red lips, rosy cheeks, ears, sleek center-parted hair and white T-shirt texture, with soft clean edges, 100% matches the reference. It guides the look of her face and fabric only; the framing and her size in the frame always follow @Image 1.
+
+### LOCATION MAP
+- **Foreground:** empty warm-grey floor with a soft contact shadow under her bare feet.
+- **Midground:** the woman standing at the exact horizontal center of the frame.
+- **Background:** a seamless warm-grey cyclorama with no horizon line. Wide empty space on both sides of her and above her head, exactly as in @Image 1.
+
+### FIRST FRAME / BLOCKING
+Exactly @Image 1, identical in framing, her size in the frame, position and pose: wide shot, full body small at frame center, heels together, both arms hanging relaxed at her sides, chin level, calm doll-like face, camera at chest height, locked-off, with generous headroom above her hair and floor visible below her feet.
+
+### FORMAT MODE
+One continuous shot on the @Image 1 wide framing. The camera does not cut on its own and does not move.
+- **0.0s to 2.0s:** opens exactly on @Image 1. At 0.3s she lifts her chin high into a haughty pose: nose up, shoulders pulled back, her right hand rising to rest on her hip with the elbow out, eyes looking down her nose at the lens with heavy half-lidded lids, a small smug tilt of the head, a tiny sniff. At 1.8s she lets her hand drop from her hip to hang at her side and stands straight again, as in @Image 1.
+- **2.0s to 3.2s:** her legs stretch smoothly in about 1.0s until they reach exactly the length in @Image 2, mostly the shins below the chong kraben lengthening; her feet stay planted on the same spot and her whole upper body rises straight up until the top of her head reaches exactly the height shown in @Image 2. The growth stops precisely at the @Image 2 size. Her haughty face drops into wide-eyed surprise as she rises.
+- **3.2s to 5.2s:** she wobbles on her new long legs like a newborn fawn: knees buckle and lock, her body sways left, then right, both thin arms lift slightly out from her sides for balance with fingers spread, her bare toes grip the floor; she takes one tiny shuffle step, steadies herself, then freezes stiffly upright at the @Image 2 height with a tense face.
+- **5.2s to 6.4s:** her torso puffs out smoothly in about 1.0s until it reaches the size in @Image 3, like a soft balloon filling with air, with one small elastic bounce; her chest, belly, T-shirt and chong kraben widen to the silhouette of @Image 3, and her legs match @Image 3, while her arms stay exactly as thin and slender as before, simply pushed a little outward from her sides by the rounder torso; her head and face keep the same size and her legs keep the @Image 2 length; the swelling stops precisely at the @Image 3 size, feet on the same spot.
+- **6.4s to 7.6s:** she sways once from the new weight, steadies, looks down at her round body and her skinny arms sticking out from it, then back up at the lens with a blank, stunned stare.
+- **7.6s to 8.8s:** her whole body shrinks back smoothly in about 1.0s, like air letting out of a balloon: the torso deflates and the legs shorten at the same time, with one small elastic bounce, until she is exactly her original @Image 1 size and shape, the top of her head back at the @Image 1 height, her feet on the same spot.
+- **8.8s to 10.0s:** she lets out a relieved breath, her shoulders drop, she glances down at her normal body, then lifts her eyes to the lens and settles into the exact standing pose of @Image 1: heels together, arms hanging relaxed at her sides, chin level, calm doll-like face. The final frame matches @Image 1 exactly in size, framing, position and pose.
+
+### OPTICS
+63° wide, exactly the framing of @Image 1, locked-off for the full 10.0s. No drift, no zoom, no push-in, no reframing at any point. Her whole body, from the top of her hair to her feet, stays small inside the wide frame at every moment.
+
+### CAMERA
+Static tripod at chest height, centered on her, completely still for the full shot, holding the @Image 1 wide composition from first frame to last. Clean, soft, even tonal look with gentle falloff on the background.
+
+### ACTION
+She never leaves her mark; her feet stay on the same spot except for one tiny shuffle step during the wobble. The hand rises to her hip at 0.3s and leaves it before the legs grow. The leg stretch is one smooth, continuous growth that ends at the exact @Image 2 height. The wobble reads as real loss of balance: weight swinging side to side, knees bending and straightening, thin arms working to steady her. The torso puff is one smooth swell with a single soft bounce that ends at the @Image 3 size. The shrink is one smooth deflation of torso and legs together with a single soft bounce that ends at the exact @Image 1 size. Her arms keep their original thin, slender shape and normal length throughout; the contrast of skinny arms against a round body reads as comic.
+
+### PERFORMANCE
+Calm doll-like face on the first frame, then haughty and smug: chin high, lips pressed in a tiny superior pout, half-lidded eyes looking down at the lens, one brow slightly raised. Eyes widening and brows lifting as she rises; lips pressed tight, eyes darting down, brow knotted while she wobbles; on the torso puff her eyes go round; a blank, stunned stare at the lens; on the shrink her cheeks puff and release with a little exhale; then relief softens her brows, and she settles back into the calm doll-like face of @Image 1.
+
+### PHYSICS
+Ponytail swings a half-beat behind the head tilt and each sway, then settles. T-shirt sleeves and hem ripple on the wobble. The chong kraben folds swing with each sway, fill out and round as her torso puffs, then fall back into their original drape as she shrinks. Knees flex visibly under her weight. Her thin arms hang slightly away from the rounder torso, then return to her sides. The soft contact shadow under her feet stays planted, grows wider as her body widens, and returns to its original size as she shrinks.
+
+### LIGHTING
+Large soft key from camera-left at 5200K, soft fill from camera-right at about 1:2, gentle rim on hair and shoulders matching the warm-grey background tone, one soft catch-light in each eye. No haze. Her silhouette is lit as part of the room, so hair, arms, legs and clothing blend into the background with natural soft edges.
+
+### COLOR GRADE
+Warm-grey studio with soft neutral highlights; pale porcelain skin with rosy cheeks; clean white T-shirt; deep crimson chong kraben as the strongest colour; glossy black hair.
+
+### WARDROBE
+Loose white crew-neck T-shirt with sleeves to the elbows, deep crimson-red chong kraben ending below the knees, barefoot, hair in a sleek low ponytail, exactly as @Image 1; the T-shirt body and chong kraben stretch to fit her rounder torso, then return to their original fit as she shrinks back.
+
+### AUDIO
+SFX only: quiet studio room tone, a small haughty sniff, a soft rubbery stretching creak as her legs grow, light bare-foot taps and squeaks on the floor during the wobble, a soft pneumatic whoosh as her torso puffs, a tiny elastic snap on the bounce, a soft deflation hiss as she shrinks, a quiet relieved sigh, studio silence to end.
+
+---
+
+## Prompt 3: Thai Dance Rehearsal Room — Blackout & Ghost Altar (Dissolvenza Stanza e Altare)
+**Formato:** Video 10.0s, 16:9, 24 fps, real-time
+
+### SCENE CONTEXT
+One 10.0s continuous locked-off wide shot in stylized 3D animated-film style. A young woman stands alone in a bright warm-grey studio, facing the camera; suddenly the studio dissolves into an empty Thai dance rehearsal room at night lit by a single bare bulb. From that moment she stays in a frightened pose to the end, hugging herself with her hands gripping her own upper arms and looking left and right again and again, always facing the camera, as the bulb flickers on and off and, with each blackout, Thai musical instruments and a Wai Khru altar appear around the room like a ghost story. Quiet, eerie horror mood.
+
+### ACTIVE REFERENCES
+- **@Image 1:** start frame and framing lock: young Thai woman, stylized 3D designer-toy proportions, porcelain-pale skin, long slender neck, thin arms, glossy jet-black hair with a center part tied in a low ponytail, loose white crew-neck T-shirt, deep crimson-red chong kraben, barefoot, standing at the center of a bright warm-grey seamless studio, facing the camera, 100% matches the reference.
+- **@Image 2:** the same woman, same size and position in the frame, facing the camera, now standing under the single bare bulb in the empty rehearsal room, 100% matches the reference for room, framing, her size and position.
+- **@Image 3:** character reference for her face, body, hair and clothing detail, 100% matches the reference. It guides her look only; her size and position in the frame follow @Image 1.
+- **@Image 4:** the empty rehearsal room plate: worn teak floor, pale green peeling walls, one long mirror with a wooden barre, two dark night windows, wooden ceiling beams, one bare bulb hanging at frame center, 100% matches the reference.
+- **@Image 5:** the same room with everything that appears: a Wai Khru altar with a white khon mask, two lit candles and marigold offerings on a low platform at the back wall, two shorter mirrors on either side, and a Thai piphat ensemble along both sides — ranat ek, gong circle and barrel drums on the left; ranat, drum, zither and fiddles on the right, 100% matches the reference.
+- **@Image 6:** end target: the same woman, same size and position, facing the camera, standing under the bulb in the room of @Image 5 with the altar and instruments around her, 100% matches the reference for room, framing, her size and position.
+
+### LOCATION MAP
+- **Foreground:** open floor.
+- **Midground:** the woman at the exact horizontal center, feet on one spot, body facing the camera.
+- **Background:** first a seamless warm-grey studio; then the rehearsal room of @Image 4; finally the room of @Image 5, with the altar directly behind her and instruments on raised platforms along the left and right walls. The bulb hangs directly above her head.
+
+### FIRST FRAME / BLOCKING
+Exactly @Image 1: wide, full body small at frame center, facing the camera, heels together, arms at her sides, chin level, calm doll-like face, camera at chest height, locked-off.
+
+### FORMAT MODE
+One continuous shot. The camera does not cut on its own and does not move.
+- **0.0s to 1.5s:** exactly @Image 1. Bright, soft, even studio light. She stands still facing the camera, one slow blink.
+- **1.5s to 2.5s:** the bright studio light snaps off to near black for a beat; a bulb clicks on above her; the warm-grey studio is gone and the empty rehearsal room of @Image 4 surrounds her, matching the room, framing, size and position of @Image 2. In that instant she startles: her shoulders jump up and she crosses her arms over her chest, gripping her own upper arms with both hands, hugging herself tight. She holds this frightened self-hug from here to the last frame.
+- **2.5s to 5.0s:** hugging herself, shoulders hunched up toward her ears, knees bent slightly and pressed together, a fine tremble through her body, she keeps looking around: her head turns to camera-left, then to camera-right, then left again, about 30 degrees each way, her eyes darting even wider than her head, her chest and hips always square to the camera. The bulb begins to flicker irregularly — on, off, a stuttering half-light, on again — each off-beat dropping the room into deep blue-black with her silhouette barely visible.
+- **5.0s to 7.5s:** on a blackout at 5.0s the bulb dies for a beat; when it stutters back on, the barrel drums, gong circle and ranat ek are standing on the left side of the room where there was empty floor; she flinches, grips her arms tighter and snaps her head toward camera-left. Another blackout at 6.2s; when the light returns, the ranat, drum, zither and fiddles stand on the right side, and the Wai Khru altar with the white khon mask stands at the back wall behind her, its two candles already burning; she flinches again and snaps her head toward camera-right. Each object appears only during darkness, fully solid when the light returns, exactly as placed in @Image 5.
+- **7.5s to 10.0s:** the bulb keeps flickering on and off. The room now matches @Image 6. She is still hugging herself, gripping her upper arms, shoulders hunched, knees together, trembling, and still looking left and right in quick nervous turns, faster now, her face always toward the camera. The final lit frame matches the room, framing, her size and position of @Image 6, with her in this frightened self-hug.
+
+### OPTICS
+63° wide, the framing of @Image 1 for the full 10.0s. No drift, no zoom, no reframing. Her full body stays small at frame center in every frame.
+
+### CAMERA
+Static tripod at chest height, completely still for the full shot. The only motion comes from the light, the room and the character. Soft, filmic tonal look; deep shadows during blackouts.
+
+### ACTION
+She never leaves her mark and keeps her face, chest and hips toward the camera from the first frame to the last. From 1.5s to the end she holds one continuous frightened pose: arms crossed over her chest, both hands gripping her own upper arms, shoulders hunched, knees pressed together, trembling. Her head keeps turning left and right in small nervous looks, about 30 degrees at most each way, never stopping for long, with her eyes doing extra darting. The studio-to-room change happens through one beat of darkness. The instruments and altar appear only in the dark moments of the flicker, never sliding or growing in view: dark, then they are simply there.
+
+### PERFORMANCE
+Calm doll-like face at the start. From the room change onward: eyes wide and round, brows pinched upward, lips pressed tight and trembling, chin tucked, shallow breaths. Each reveal adds a sharper flinch and wider eyes. Her fear never drops back to calm.
+
+### PHYSICS
+The bulb swings a few centimetres on its cord after the first flicker and keeps a slow sway. Her ponytail swings a half-beat behind each head turn. Her fingers press into the T-shirt sleeves on her upper arms, bunching the fabric. A fine tremble runs through her shoulders and arms. The candle flames on the altar lean slightly as if touched by a draft. Her contact shadow on the floor sharpens under the bulb and vanishes in each blackout.
+
+### LIGHTING
+0.0s to 1.5s: bright, even, soft studio light at 5200K. From 1.5s: a single bare incandescent bulb at 2700K directly overhead as the key, a warm pool of light on the floor around her feet, falling off fast to blue-black corners; faint cold moonlight at 6500K through the windows as a dim fill; two small candle glows at the altar once it appears. The flicker is irregular: long on, short off, stuttering half-light, off, on. One warm catch-light in each eye when the bulb is on.
+
+### COLOR GRADE
+Start: clean warm-grey studio. Room: warm amber light pool against deep teal-green walls and blue-black shadows; crimson chong kraben and the red-and-gold lacquer of the instruments and altar are the strongest colours; the white khon mask glows faintly.
+
+### WARDROBE
+Loose white crew-neck T-shirt with sleeves to the elbows, deep crimson-red chong kraben ending below the knees, barefoot, hair in a sleek low ponytail, exactly as @Image 1 and @Image 3.
+
+### AUDIO
+SFX only: soft studio room tone, then a sharp electrical click and a low hum as the bulb turns on; her startled gasp; the hollow quiet of a large wooden room; irregular bulb buzzing, crackling and clicking with every flicker; cotton rustling as she grips her arms; a single soft wooden creak in the darkness before each reveal; a faint hollow resonance from the drums as they appear; the tiny hiss of candle flames; her shaky, shallow breathing to the end.
+
+### STYLE
+Stylized 3D animated-film render, smooth matte clay-like materials, soft subsurface skin, clean natural edges, horror-film lighting and timing, real-time.
+
+---
+
+## Prompt 4: Thai Dance Puppet Horror — Color Beats (Danza Tradizionale e Marionetta Horror)
+**Formato:** Video ~6.0s continuous take
+
+### SCENE CONTEXT
+A 3D-cartoon horror short. Inside a dark Thai classical dance rehearsal room at night, a young Thai dancer in a white T-shirt and a deep crimson-red chong kraben performs Thai classical dance in place under a single hanging bulb, but the dance is wrong. Her arms flow slowly while her head floats perfectly still, her fingers bend a little too far back, and every time the bulb flickers back on her arms have jumped into a new pose, like frames missing from a film. With each flicker the light changes colour: yellow, then blue, then purple, then green, then red. With each colour the dance grows more puppet-like, as if invisible strings are pulling her. Her face never changes: a fixed, unblinking stare into the lens and a strange closed-lip smile. Behind her, the two altar candles burn with restless, living flames. One continuous take, about 6 seconds.
+
+### ACTIVE REFERENCES
+- **@Image 1:** first frame and colour beat 1: warm yellow-amber light. The opening frame is exactly @Image 1. 100% matches the reference in framing, pose, character and room.
+- **@Image 2:** colour beat 2: cold moon-blue light on the same framing.
+- **@Image 3:** colour beat 3: violet-purple light on the same framing.
+- **@Image 4:** colour beat 4: sickly ghost-green light on the same framing.
+- **@Image 5:** colour beat 5: deep blood-red light on the same framing.
+- **@Image 6:** character reference: her face, eye shape, porcelain skin, black hair pulled back into a long low ponytail, white T-shirt and crimson-red chong kraben 100% match the reference.
+- **@Image 7:** location reference: the Thai dance rehearsal room with the Wai Khru altar, the two candles, marigold offering trays and the Thai piphat instruments 100% match the reference.
+
+### LOCATION MAP
+She stands at the horizontal centre of the frame on the teak floor, directly under the single bare bulb, which hangs just above the top edge of the frame and is the only light source that changes colour. Behind her, centred on the back wall, is the Wai Khru altar with two tall white candles, brass trays of marigold and jasmine, and red-and-gold cloth. A dark-framed rehearsal mirror stands on camera-right. Thai instruments sit in deep shadow along camera-left and camera-right.
+
+### FIRST FRAME / BLOCKING
+The video opens exactly on @Image 1: a medium shot from head to waist, with her centred, facing the camera and looking straight into the lens. She stays in this same spot for the whole shot, facing the camera; her torso turns at most 20° either way while her eyes stay locked on the lens.
+
+### FORMAT MODE
+One continuous shot, 6.0 seconds, a single locked-off camera. Only the light and her movements change.
+
+### OPTICS
+47° field of view, matching the medium-shot framing of @Image 1. Deep focus keeps her face and the altar candles both readable, with a slight softness on the far wall.
